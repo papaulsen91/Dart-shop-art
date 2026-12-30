@@ -40,3 +40,42 @@ These are original cosmetic shop thumbnails.
 - https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/shafts/shaft_08_galaxy.png
 - https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/shafts/shaft_09_chrome_deco.png
 - https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/shafts/shaft_10_lightning_etched.png
+
+## grips
+
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/grips/grip_01_midnight_silver.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/grips/grip_02_neon_cyan_circuit.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/grips/grip_03_molten_ember.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/grips/grip_04_frost_crystal.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/grips/grip_05_toxic_green.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/grips/grip_06_royal_purple_gold.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/grips/grip_07_crimson.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/grips/grip_08_galaxy_starfield.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/grips/grip_09_gold_art_deco.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/grips/grip_10_violet_lightning.png
+
+## gloves
+
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/gloves/glove_01_midnight_silver.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/gloves/glove_02_neon_cyan_circuit.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/gloves/glove_03_molten_ember.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/gloves/glove_04_frost_crystal.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/gloves/glove_05_toxic_green.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/gloves/glove_06_royal_purple_gold.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/gloves/glove_07_crimson_wings.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/gloves/glove_08_galaxy_starfield.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/gloves/glove_09_gold_art_deco.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/gloves/glove_10_electric_violet_lightning.png
+
+## bullseye
+
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/bullseye/bullseye_01_silver_shockwave.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/bullseye/bullseye_02_cyan_neon_pulse.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/bullseye/bullseye_03_molten_ember_flame.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/bullseye/bullseye_04_frost_ice_shatter.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/bullseye/bullseye_05_toxic_green_fireworks.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/bullseye/bullseye_06_royal_purple_coin_confetti.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/bullseye/bullseye_07_crimson_energy_blast.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/bullseye/bullseye_08_galaxy_vortex.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/bullseye/bullseye_09_gold_art_deco.png
+- https://raw.githubusercontent.com/papaulsen91/Dart-shop-art/main/bullseye/bullseye_10_violet_lightning.png
